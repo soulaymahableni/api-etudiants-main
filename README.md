@@ -262,6 +262,30 @@ SERVER_PORT=8080
 5. Créer une Pull Request
 6. Attendre la revue de code
 
+## 📋 Règles de Review de Code
+
+### Processus de Review
+- **Délai de review** : Toute PR doit être relue dans les 48h suivant sa création
+- **Approbation requise** : Au minimum une review approuvée est nécessaire avant le merge
+- **Commentaires bloquants** : Tous les commentaires bloquants doivent être résolus avant le merge
+- **Tests obligatoires** : Les tests doivent passer et la couverture doit être >80%
+
+### Critères de Review
+- **Qualité du code** : Le code doit respecter les conventions de style du projet
+- **Performance** : Les changements ne doivent pas dégrader les performances
+- **Sécurité** : Vérifier l'absence de vulnérabilités
+- **Documentation** : La documentation doit être mise à jour si nécessaire
+- **Tests** : Les tests doivent couvrir les nouveaux cas d'usage
+
+### Branches Protégées
+Les branches suivantes sont protégées :
+- `main` : Branche principale de production
+- `version-3` : Branche de développement du Sprint 3
+
+### Conventions de Commit
+- Format : `ETUD-XX : description concise de la tâche`
+- Exemple : `ETUD-15 : création du microservice grading-service`
+
 
 
 ---
